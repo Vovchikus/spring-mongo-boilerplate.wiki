@@ -4,6 +4,10 @@
 
 `POST /entities`
 
+### Body
+* String title
+* String description
+
 ### Example
 
 Request: `curl -i -H "Accept: application/json" -X POST http://localhost:8080/entities -d '{
