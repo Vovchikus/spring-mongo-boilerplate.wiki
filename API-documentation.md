@@ -2,11 +2,11 @@ Welcome to the home24 wiki!
 
 ## Token
 
-* Create account and getting Token: [POST /token](https://github.com/Vochikus/home24/wiki/REST-POST-token)
+* Create account and getting Token: [POST /token](https://github.com/Vovchikus/home24/wiki/REST-POST-token)
 
 ## Account
 
-* Get account information: [GET /account](https://github.com/Vochikus/home24/wiki/REST-GET-account)
+* Get account information: [GET /account](https://github.com/Vovchikus/home24/wiki/REST-GET-account)
 
 ## Entities
 
