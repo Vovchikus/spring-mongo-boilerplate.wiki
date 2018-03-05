@@ -2,13 +2,7 @@
 
 ### URI
 
-`GET /entities/{id}`
-
-### Params
-* `id` - identifier of the entity to retrieve
-
-### Output
-
+`POST /entities`
 
 ### Example
 
