@@ -1,7 +1,5 @@
 [Back to REST API](https://github.com/Vovchikus/home24/wiki/API-documentation)
 
-Retrieve message body
-
 ### URI
 
 `GET /entities/{id}`
