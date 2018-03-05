@@ -11,4 +11,8 @@ Request: `curl -i -H "Accept: application/json" -H 'x-auth-token: PViz/S3F4J4HT1
 Response: (JSON reformatted for readability)
 
     HTTP/1.1 200 OK
-    Content-Type: application/json; charset=utf-8    
+    Content-Type: application/json; charset=utf-8   
+    {
+    "token": "PViz/S3F4J4HT1g1XeXfJ0H09M+i7Bmhfqlgdomjsb0=",
+    "email": "test@mail.com"
+    } 
