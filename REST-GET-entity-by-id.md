@@ -22,8 +22,8 @@ Response: (JSON reformatted for readability)
     Content-Type: application/json; charset=utf-8    
     {
     "id": "5a9d46571ed7970001851264",
-    "title": "My second 555",
-    "description": "My second 666",
+    "title": "My title",
+    "description": "My description",
     "created": {
         "year": 2018,
         "month": "MARCH",
