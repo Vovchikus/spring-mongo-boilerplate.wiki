@@ -10,11 +10,11 @@ Welcome to the home24 wiki!
 
 ## Entities
 
-* Get entity by ID: [GET /entities/{id}](https://github.com/Vochikus/home24/wiki/REST-GET-entity-by-id)
-* Create entity : [POST /entities](https://github.com/Vochikus/home24/wiki/REST-POST-entity)
-* Update entity by ID : [PUT /entities/{id}](https://github.com/Vochikus/home24/wiki/REST-PUT-entity)
-* Delete entity by ID : [DELETE /entities/{id}](https://github.com/Vochikus/home24/wiki/REST-DELETE-entity)
-* Get all entities : [GET /entities](https://github.com/Vochikus/home24/wiki/REST-GET-ALL-entities)
+* Get entity by ID: [GET /entities/{id}](https://github.com/Vovchikus/home24/wiki/REST-GET-entity-by-id)
+* Create entity : [POST /entities](https://github.com/Vovchikus/home24/wiki/REST-POST-entity)
+* Update entity by ID : [PUT /entities/{id}](https://github.com/Vovchikus/home24/wiki/REST-PUT-entity)
+* Delete entity by ID : [DELETE /entities/{id}](https://github.com/Vovchikus/home24/wiki/REST-DELETE-entity)
+* Get all entities : [GET /entities](https://github.com/Vovchikus/home24/wiki/REST-GET-ALL-entities)
 
 
 
