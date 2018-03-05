@@ -25,4 +25,4 @@ Response: (JSON reformatted for readability)
     {
     "token": "PViz/S3F4J4HT1g1XeXfJ0H09M+i7Bmhfqlgdomjsb0=",
     "email": "test@mail.com"
-}
+    }
