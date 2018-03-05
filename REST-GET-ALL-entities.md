@@ -6,7 +6,7 @@
 
 ### Example
 
-Request: `curl -i -H "Accept: application/json" http://localhost:8080/entities/5a9d46571ed7970001851264`
+Request: `curl -i -H "Accept: application/json" http://localhost:8080/entities`
 
 Response: (JSON reformatted for readability)
 
