@@ -10,10 +10,11 @@
 
 ### Example
 
-`curl -i -H "Accept: application/json" -X POST http://localhost:8080/entities -d '{
-	"title": "My title",
-	"description": "My description"
-}'`
+`curl -X POST  http://localhost:8080/entities/ -H 'content-type: application/json' -d '{
+"title": "My test title",
+"description": "My test description"
+}'
+`
 
 Response: (JSON reformatted for readability)
 
