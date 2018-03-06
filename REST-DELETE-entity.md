@@ -9,7 +9,7 @@
 
 ### Example
 
-Request: `curl -i -H "Accept: application/json" -X DELETE http://localhost:8080/entities/5a9d46601ed7970001851266
+`curl -i -H "Accept: application/json" -X DELETE http://localhost:8080/entities/5a9d46601ed7970001851266`
 
 Response: (JSON reformatted for readability)
 
