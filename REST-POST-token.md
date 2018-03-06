@@ -10,7 +10,7 @@
 
 ### Example
 
-`curl -X POST   http://localhost:8080/token   -H 'content-type: application/json'   -H 'postman-token: 1ea68f90-d17c-7cee-92bf-068361522dee'   -d '{
+`curl -X POST   http://localhost:8080/token   -H 'content-type: application/json' -d '{
     "email": "test@yandex.ru",
     "password": "password"
 }'`
