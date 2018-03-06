@@ -10,7 +10,7 @@
 
 ### Example
 
-Request: `curl -i -H "Accept: application/json" -X POST http://localhost:8080/entities -d '{
+`curl -i -H "Accept: application/json" -X POST http://localhost:8080/entities -d '{
 	"title": "My title",
 	"description": "My description"
 }'`
