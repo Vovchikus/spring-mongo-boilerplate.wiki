@@ -13,10 +13,7 @@
 
 ### Example
 
-Request: `curl -i -H "Accept: application/json" -X PUT http://localhost:8080/entities/5a9d46601ed7970001851266 -d '{
-	"title": "My title updated",
-	"description": "My description updated"
-}'`
+`curl -X PUT -H 'content-type: application/json' http://localhost:8080/entities/5a9e6f13a1de180001a4bd88 -d '{"title": "My title updated","description": "My description updated"}'`
 
 Response: (JSON reformatted for readability)
 
